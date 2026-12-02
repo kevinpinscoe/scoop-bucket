@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kevinpinscoe/vermilian/releases/download/v1.8.1/Vermilian-win32-x64-1.8.1.zip",
-      "hash": "b78b39bde3814dc2dad5dfdad5a64ce8f6629298e43c7072aa951800d12467e0",
+      "url": "https://github.com/kevinpinscoe/vermilian/releases/download/v1.8.2/Vermilian-win32-x64-1.8.2.zip",
+      "hash": "19e0793a2430500e5df4774947aa8f7b4594c30b2712fa12941f46ee586ee462",
       "bin": "Vermilian.exe",
       "shortcuts": [["Vermilian.exe", "Vermilian"]]
     }
